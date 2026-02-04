@@ -1,7 +1,7 @@
 {
   "name": "@lxgicstudios/docvert",
-  "version": "1.0.0",
-  "description": "Convert documents between formats. PDF, DOCX, HTML, Markdown, TXT. Zero-config CLI tool.",
+  "version": "1.0.1",
+  "description": "Convert documents between formats. PDF to Markdown, DOCX to HTML, TXT extraction. Zero-config CLI tool.",
   "main": "src/index.js",
   "bin": {
     "docvert": "./bin/cli.js"
@@ -10,15 +10,26 @@
     "test": "node test/test.js"
   },
   "keywords": [
-    "document",
+    "cli",
+    "conversion",
     "converter",
-    "pdf",
+    "developer-tools",
+    "doc",
     "docx",
-    "markdown",
+    "document",
+    "extract",
     "html",
-    "cli"
+    "markdown",
+    "npx",
+    "office",
+    "parse",
+    "pdf",
+    "text",
+    "transform",
+    "txt",
+    "word"
   ],
-  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "author": "LXGIC Studios <hello@lxgicstudios.com> (https://lxgicstudios.com)",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -28,9 +39,21 @@
   "bugs": {
     "url": "https://github.com/lxgicstudios/docvert/issues"
   },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/lxgicstudios"
+  },
   "engines": {
     "node": ">=16.0.0"
   },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md"
+  ],
   "dependencies": {
     "mammoth": "^1.6.0",
     "turndown": "^7.1.2",
